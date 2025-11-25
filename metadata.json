@@ -1,0 +1,5 @@
+{
+  "name": "Thronic",
+  "description": "Un platform game frenetico in stile parkour con grafica al neon e generazione di livelli tramite AI.",
+  "requestFramePermissions": []
+}
